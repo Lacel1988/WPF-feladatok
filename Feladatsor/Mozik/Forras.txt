@@ -1,0 +1,47 @@
+Segítség a kapcsolódáshoz és a lista feltöltéséhez
+
+Kapcsolódás:
+
+private readonly string connectionString = "datasource=127.0.0.1;port=3306;username=root;password=;database=mozik;";
+private readonly MySqlConnection connection;
+
+connection = new MySqlConnection(connectionString);
+connection.Open();
+connection.Close();
+
+Lekérdezés mintája:
+
+string queryText = @"SELECT film.cim, rendezo.nev, rendezo.orszag, film.mufaj, film.perc
+FROM film
+INNER JOIN rendezo ON film.rendezoId = rendezo.id
+ORDER BY film.id";
+
+MySqlCommand command = new(queryText, connection);
+MySqlDataReader reader = command.ExecuteReader();
+
+List<Film> adatok = new();
+
+while (reader.Read())
+{
+    adatok.Add(new Film(reader));
+}
+
+reader.Close();
+
+DataGrid:
+
+dgFilmek.ItemsSource = adatok;
+dgFilmek.SelectedIndex = 0;
+
+Kiválasztott sor kezelése:
+
+Film kivalasztott = dgFilmek.SelectedItem as Film;
+
+Label példa:
+
+lblMufaj.Content = "Műfaj: " + kivalasztott.Mufaj;
+
+Számlálás példa:
+
+int db = adatok.Count(x => x.Orszag == "amerikai");
+lblDb.Content = "Amerikai rendezők száma: " + db;

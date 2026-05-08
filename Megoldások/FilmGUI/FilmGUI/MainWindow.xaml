@@ -1,0 +1,26 @@
+﻿<Window x:Class="FilmGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FilmGUI"
+        mc:Ignorable="d"
+        Title="FilmekGUI" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+        <DataGrid x:Name="eredmenyTabla" d:ItemsSource="{d:SampleData ItemCount=5}"/>
+        <StackPanel Grid.Column="1">
+            <Button x:Name="Feladat4Gomb" Content="Film műfaja" Height="70" Click="Feladat4Gomb_Click"/>
+            <Button x:Name="Feladat5Gomb" Content="Amerikai rendezők száma" Height="70" Click="Feladat5Gomb_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Column="2">
+            <Label x:Name="Feladat4Label" Content="" Height="70"/>
+            <Label x:Name="Feladat5Label" Content="" Height="70"/>
+        </StackPanel>
+
+    </Grid>
+</Window>

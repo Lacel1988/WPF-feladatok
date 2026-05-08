@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3B4A85-627F-4600-8A3A-8D1241DC82BC}|FilmGUI\\FilmGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\filmgui\\filmgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3B4A85-627F-4600-8A3A-8D1241DC82BC}|FilmGUI\\FilmGUI.csproj|solutionrelative:filmgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3B4A85-627F-4600-8A3A-8D1241DC82BC}|FilmGUI\\FilmGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\filmgui\\filmgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2E3B4A85-627F-4600-8A3A-8D1241DC82BC}|FilmGUI\\FilmGUI.csproj|solutionrelative:filmgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E3B4A85-627F-4600-8A3A-8D1241DC82BC}|FilmGUI\\FilmGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\filmgui\\filmgui\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E3B4A85-627F-4600-8A3A-8D1241DC82BC}|FilmGUI\\FilmGUI.csproj|solutionrelative:filmgui\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Film.cs",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\FilmGUI\\Film.cs",
+              "RelativeDocumentMoniker": "FilmGUI\\Film.cs",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\FilmGUI\\Film.cs",
+              "RelativeToolTip": "FilmGUI\\Film.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T07:44:47.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\FilmGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FilmGUI\\MainWindow.xaml",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\FilmGUI\\MainWindow.xaml",
+              "RelativeToolTip": "FilmGUI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-13T13:58:33.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\FilmGUI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FilmGUI\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\FilmGUI\\FilmGUI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "FilmGUI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAEEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T08:49:08.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

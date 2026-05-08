@@ -1,0 +1,66 @@
+Segítség a kapcsolódáshoz és a lista feltöltéséhez
+
+Kapcsolódás:
+
+private readonly string connectionString = "datasource=127.0.0.1;port=3306;username=root;password=;database=allatkert;";
+private readonly MySqlConnection connection;
+
+connection = new MySqlConnection(connectionString);
+connection.Open();
+connection.Close();
+
+Lekérdezés mintája a DataGrid feltöltéséhez:
+
+string queryText = @"SELECT allatok.nev, allatok.faj, gondozok.nev
+FROM allatok
+INNER JOIN gondozok ON allatok.gondozoId = gondozok.id
+ORDER BY allatok.id";
+
+MySqlCommand command = new(queryText, connection);
+MySqlDataReader reader = command.ExecuteReader();
+
+List<AllatAdat> adatok = new();
+
+while (reader.Read())
+{
+    adatok.Add(new AllatAdat(reader));
+}
+
+reader.Close();
+
+DataGrid:
+
+eredmenyTabla.ItemsSource = adatok;
+eredmenyTabla.SelectedIndex = 0;
+
+Kiválasztott sor kezelése:
+
+AllatAdat kivalasztott = eredmenyTabla.SelectedItem as AllatAdat;
+
+Label példa:
+
+label.Content = "Faj: " + kivalasztott.Faj;
+
+Kapcsolat a táblák között:
+
+allatok.gondozoId = gondozok.id
+
+Példa külön lekérdezésre a kiválasztott állat neve alapján:
+
+string lekerdezesSzoveg = $@"SELECT elohely
+FROM allatok
+WHERE nev = '{kivalasztott.Nev}'";
+
+Példa INNER JOIN-os lekérdezésre gombhoz:
+
+string lekerdezesSzoveg = $@"SELECT gondozok.muszak
+FROM allatok
+INNER JOIN gondozok ON allatok.gondozoId = gondozok.id
+WHERE allatok.nev = '{kivalasztott.Nev}'";
+
+Példa darabszám lekérdezésre:
+
+string lekerdezesSzoveg = @"SELECT COUNT(*)
+FROM allatok
+INNER JOIN gondozok ON allatok.gondozoId = gondozok.id
+WHERE gondozok.varos = 'Debrecen'";

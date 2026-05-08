@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\allatkertgui\\allatkertgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|solutionrelative:allatkertgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\allatkertgui\\allatkertgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|solutionrelative:allatkertgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\allatkertgui\\allatkertgui\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|solutionrelative:allatkertgui\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\allatkertgui\\allatkertgui\\allatadat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBC665EC-A65B-4885-A8D5-A957AB37DE85}|AllatkertGUI\\AllatkertGUI.csproj|solutionrelative:allatkertgui\\allatadat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AtletikaiGUI\\AtletikaiGUI\\MainWindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AtletikaiGUI\\AtletikaiGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\AtletikaiGUI\\AtletikaiGUI\\MainWindow.xaml",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AtletikaiGUI\\AtletikaiGUI\\MainWindow.xaml",
+              "RelativeToolTip": "..\\AtletikaiGUI\\AtletikaiGUI\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T08:47:15.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AllatAdat.cs",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\AllatAdat.cs",
+              "RelativeDocumentMoniker": "AllatkertGUI\\AllatAdat.cs",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\AllatAdat.cs",
+              "RelativeToolTip": "AllatkertGUI\\AllatAdat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:22:18.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "AllatkertGUI\\MainWindow.xaml",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\MainWindow.xaml",
+              "RelativeToolTip": "AllatkertGUI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T08:13:47.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AllatkertGUI\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "AllatkertGUI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:13:46.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "AllatkertGUI\\MainWindow.xaml",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\AllatkertGUI\\AllatkertGUI\\MainWindow.xaml",
+              "RelativeToolTip": "AllatkertGUI\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T08:14:53.766Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

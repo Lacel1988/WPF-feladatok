@@ -1,0 +1,32 @@
+﻿<Window x:Class="AllatkertGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AllatkertGUI"
+        mc:Ignorable="d"
+        Title="AllatkertGUI" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel>
+            <DataGrid x:Name="eredmenyTabla" Height="435" d:ItemsSource="{d:SampleData ItemCount=5}"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1">
+            <Button x:Name="Feladat4Gomb" Content="4. Feladat" Click="Feladat4Gomb_Click"/>
+            <Button x:Name="Feladat5Gomb" Content="5. Feladat" Click="Feladat5Gomb_Click"/>
+            <Button x:Name="Feladat6Gomb" Content="6. Feladat" Click="Feladat6Gomb_Click"/>
+            <Button x:Name="Feladat7Gomb" Content="7. Feladat" Click="Feladat7Gomb_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Column="2">
+            <Label x:Name="Feladat4Label" Content=""/>
+            <Label x:Name="Feladat5Label" Content=""/>
+            <Label x:Name="Feladat6Label" Content=""/>
+            <Label x:Name="Feladat7Label" Content=""/>
+        </StackPanel>
+
+    </Grid>
+</Window>

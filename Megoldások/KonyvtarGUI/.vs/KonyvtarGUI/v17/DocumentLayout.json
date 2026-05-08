@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\konyvtargui\\konyvtargui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|solutionrelative:konyvtargui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\konyvtargui\\konyvtargui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|solutionrelative:konyvtargui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\konyvtargui\\konyvtargui\\konyvtar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|solutionrelative:konyvtargui\\konyvtar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|d:\\backend miki\\szakmaivizsga feladatsor\\gyakorlas\\konyvtargui\\konyvtargui\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{491420FB-F6E1-45CC-A63A-A414CD22627B}|KonyvtarGUI\\KonyvtarGUI.csproj|solutionrelative:konyvtargui\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KonyvtarGUI\\MainWindow.xaml",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\MainWindow.xaml",
+              "RelativeToolTip": "KonyvtarGUI\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-02T09:40:44.065Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KonyvtarGUI\\MainWindow.xaml",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\MainWindow.xaml",
+              "RelativeToolTip": "KonyvtarGUI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-02T09:39:12.652Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Konyvtar.cs",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\Konyvtar.cs",
+              "RelativeDocumentMoniker": "KonyvtarGUI\\Konyvtar.cs",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\Konyvtar.cs",
+              "RelativeToolTip": "KonyvtarGUI\\Konyvtar.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:50:38.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KonyvtarGUI\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Backend miki\\Szakmaivizsga feladatsor\\Gyakorlas\\KonyvtarGUI\\KonyvtarGUI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KonyvtarGUI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:39:12.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
