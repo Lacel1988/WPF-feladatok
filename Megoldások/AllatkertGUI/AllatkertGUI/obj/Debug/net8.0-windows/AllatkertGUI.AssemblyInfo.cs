@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AllatkertGUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+48181b78feb22fcc48bc7e80b3c74af5aaed4c82")]
 [assembly: System.Reflection.AssemblyProductAttribute("AllatkertGUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AllatkertGUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
