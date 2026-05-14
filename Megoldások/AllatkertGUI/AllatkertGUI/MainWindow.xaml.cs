@@ -44,38 +44,15 @@ namespace AllatkertGUI
             eredmenyTabla.ItemsSource = adatok;
             eredmenyTabla.SelectedIndex = 0;
         }
-        /*
-                private void Feladat4Gomb_Click(object sender, RoutedEventArgs e)
-                {
-                    AllatAdat kivalasztott = eredmenyTabla.SelectedItem as AllatAdat;
 
-                    string lekerdezesSzoveg = @"SELECT gondozok.muszak
-                                                FROM allatok
-                                                INNER JOIN gondozok
-                                                ON gondozok.id = allatok.gondozoId
-                                                WHERE allatok.nev = @nev";
-
-                    MySqlCommand command = new(lekerdezesSzoveg, connection);
-                    command.Parameters.AddWithValue("@nev", kivalasztott.Nev);
-
-                    MySqlDataReader reader = command.ExecuteReader();
-
-                    reader.Read();
-                    Feladat4Label.Content = "Műszak: " + reader.GetString(0);
-
-                    reader.Close();
-                }
-        */
 
 
         private void Feladat4Gomb_Click(object sender, RoutedEventArgs e)
         {
             AllatAdat kivalasztott = eredmenyTabla.SelectedItem as AllatAdat;
 
-            string lekerdezesSzoveg = $@"SELECT gondozok.muszak
+            string lekerdezesSzoveg = $@"SELECT allatok.elohely
                                  FROM allatok
-                                 INNER JOIN gondozok
-                                 ON gondozok.id = allatok.gondozoId
                                  WHERE allatok.nev = '{kivalasztott.Nev}'";
 
             MySqlCommand command = new(lekerdezesSzoveg, connection);
@@ -83,7 +60,7 @@ namespace AllatkertGUI
             MySqlDataReader reader = command.ExecuteReader();
 
             reader.Read();
-            Feladat4Label.Content = "Műszak: " + reader.GetString(0);
+            Feladat4Label.Content = "Élőhely: " + reader.GetString(0);
 
             reader.Close();
         }
@@ -140,3 +117,25 @@ namespace AllatkertGUI
         }
     }
 }
+/*
+        private void Feladat4Gomb_Click(object sender, RoutedEventArgs e)
+        {
+            AllatAdat kivalasztott = eredmenyTabla.SelectedItem as AllatAdat;
+
+            string lekerdezesSzoveg = @"SELECT gondozok.muszak
+                                        FROM allatok
+                                        INNER JOIN gondozok
+                                        ON gondozok.id = allatok.gondozoId
+                                        WHERE allatok.nev = @nev";
+
+            MySqlCommand command = new(lekerdezesSzoveg, connection);
+            command.Parameters.AddWithValue("@nev", kivalasztott.Nev);
+
+            MySqlDataReader reader = command.ExecuteReader();
+
+            reader.Read();
+            Feladat4Label.Content = "Műszak: " + reader.GetString(0);
+
+            reader.Close();
+        }
+*/
